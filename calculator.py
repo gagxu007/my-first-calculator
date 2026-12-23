@@ -1,4 +1,3 @@
-
 def add(a, b):
     return a + b
 
@@ -16,8 +15,10 @@ def divide(a, b):
 def percentage(value, percent):
     return value * percent / 100
 
-print(add(10, 5))
-print(subtract(10, 5))
-print(multiply(10, 5))
-print(divide(10, 5))
-print(percentage(200, 15))
+
+if __name__ == "__main__":
+    print(add(10, 5))
+    print(subtract(10, 5))
+    print(multiply(10, 5))
+    print(divide(10, 5))
+    print(percentage(200, 15))
